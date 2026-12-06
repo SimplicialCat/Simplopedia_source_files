@@ -16,7 +16,7 @@ Conversely, a preorder $\leq$ on $X$ defines a topology by specifying a basis
 
 - $\{\uparrow x\mid x\in X\}$, where $\uparrow x$ is the subset $\{y\in X\mid y\geq x\}$.
 
-Remark. When $x\leq y$ we sometimes say that $x$ is a **specialization** of $y$ and that $y$ is a **generalization** of $x$, two terms from algebraic geometry. In algebraic geometry, one often consider [generic points](一般点.md) on varieties (e.g. an affine line) and talk about their specializations. The closure of a generic point contains all its specializations.
+Remark. When $x\leq y$ we sometimes say that $x$ is a [**specialization**](特化.md) of $y$ and that $y$ is a **generalization** of $x$, two terms from algebraic geometry. In algebraic geometry, one often consider [generic points](一般点.md) on varieties (e.g. an affine line) and talk about their specializations. The closure of a generic point contains all its specializations.
 
 Moreover, under the above correspondence, finite [$T_0$ spaces](T0空间.md) are equivalent to finite [partial orders](偏序集.md). Non-$T_0$ spaces (preorders) can be made into $T_0$ spaces (partial orders) by identifying indistinguishable pairs, reducing the classification problem.
 

@@ -41,3 +41,7 @@ Ran 空间 $\operatorname{Ran}X$ 带有[滤过](滤过.md),
 $$
 (\operatorname{Ran}X)_n = \operatorname{Sym}^nX:= X^n / S_n.
 $$
+
+### 分层
+
+当空间 $X$ 带有[分层](分层.md)时, Ran 空间继承 $X$ 的分层结构.

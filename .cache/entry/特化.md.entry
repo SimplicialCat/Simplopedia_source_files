@@ -1,0 +1,1 @@
+{"metadata":{"slug":[{"Plain":"特化"},0],"ext":[{"Plain":"md"},1],"title":[{"Plain":"特化"},2],"tag":[{"Plain":"百科"},3],"author":[{"Lazy":[{"Local":{"url":"SimplicialCat","text":"SimplicialCat"}}]},4]},"content":{"Plain":"\n<h2>定义</h2>\n<h3>拓扑空间</h3>\n<p>拓扑空间中, 称点 $x$ 是点 $y$ 的<strong>特化</strong>就是说 $x$ 的每个邻域都包含 $y$.</p>\n"}}

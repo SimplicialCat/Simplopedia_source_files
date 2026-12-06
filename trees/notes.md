@@ -15,6 +15,8 @@ author: [SimplicialCat](SimplicialCat.md)
 
 计划中的讲稿 / 笔记:
 
+- [](pre-tangle.md)
+- [](exodromy.md)
 - [](plus-principle.md)
 - [流形与高阶范畴](mfd-cat.md)
   - [](notes-manifold-diagrams.md)

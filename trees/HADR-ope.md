@@ -44,9 +44,9 @@ p\colon \mathcal O \to \Gamma,
 $$
 记 $p^{-1}(\langle n\rangle)$ 为 $\mathcal O_{\langle n \rangle}$, 满足以下条件:
 
-- (惰性提升) $\Gamma$ 中每个惰性映射 $\langle n\rangle \rightarrowtail \langle m \rangle$ 都有沿 $p$ 的水平 (Cartesian) 提升, 且给出反向的函子 $\mathcal O_{\langle m \rangle} \to \mathcal O_{\langle n \rangle}$; 合起来这给出 $\Gamma_{\mathrm{int}}$ 上的[拉回纤维化](纤维范畴.md);
-- (Segal 条件) 由惰性映射 $\rho_i\colon \langle 1\rangle \rightarrowtail \langle n\rangle$ (将 $\{1\}$ 唯一的元素对应到单元子集 $\{i\}\subset \{1,\cdots,n\}$) 给出的态射 $\mathcal O_{\langle n \rangle} \to \prod_{i=1}^n \mathcal O_{\langle 1 \rangle}$ 是等价;
-- 对于 $X\in\mathcal O_{\langle k\rangle}$, $Y\in\mathcal O_{\langle \ell\rangle}$ 以及 $\Gamma$ 中任意态射 $f\colon \langle k\rangle \to \langle \ell \rangle$,
+- (**惰性提升**) $\Gamma$ 中每个惰性映射 $\langle n\rangle \rightarrowtail \langle m \rangle$ 都有沿 $p$ 的[拉回](推前.md)提升, 且给出反向的函子 $\mathcal O_{\langle m \rangle} \to \mathcal O_{\langle n \rangle}$; 合起来这给出 $\Gamma_{\mathrm{int}}$ 上的[拉回纤维化](纤维范畴.md);
+- (**Segal 条件**) 由惰性映射 $\rho_i\colon \langle 1\rangle \rightarrowtail \langle n\rangle$ (将 $\{1\}$ 唯一的元素对应到单元子集 $\{i\}\subset \{1,\cdots,n\}$) 给出的态射 $\mathcal O_{\langle n \rangle} \to \prod_{i=1}^n \mathcal O_{\langle 1 \rangle}$ 是等价;
+- (**[相对余极限](相对极限.md)条件**) 对于 $X\in\mathcal O_{\langle k\rangle}$, $Y\in\mathcal O_{\langle \ell\rangle}$ 以及 $\Gamma$ 中任意态射 $f\colon \langle k\rangle \to \langle \ell \rangle$,
   $$
     \operatorname{Hom}^f(X,Y) \simeq \prod_{i=1}^{k}\operatorname{Hom}^{f\rho_i}(X_i,Y),
   $$
@@ -54,9 +54,12 @@ $$
 
 我们构造 $\mathcal O$ 上的一个代数模式结构:
 
-- 基本对象的范畴取 $\mathcal O_{\langle 1\rangle}$;
-- 惰性映射就是定义中的惰性提升;
-- 活性映射就是居于 $\Gamma$ 中的活性映射之上的映射.
+- **基本对象**的范畴就取 $\mathcal O_{\langle 1\rangle}$;
+- **惰性映射**就是定义中的惰性提升;
+- **活性映射**就是居于 $\Gamma$ 中的活性映射之上的映射, 也即
+  $$
+    \mathcal O_{\mathrm{act}} = \mathcal O\times_{\Gamma}\Gamma_{\mathrm{act}}.
+  $$
 
 上述结构称为 $\Gamma$ 上的[**弱 Segal 纤维化**](弱Segal纤维化.md).
 其实, 弱 Segal 纤维化不必以 $\Gamma$ 为底, 而是可以推广到任意代数模式上.
@@ -75,11 +78,17 @@ $$
 
 **例**. $\Gamma$ 上的 Segal 纤维化 $\mathcal C \to \Gamma$, 对应于 Segal 对象 $\Gamma^{\mathrm{op}} \to \mathsf{Cat}$, 即[对称幺半范畴](对称幺半范畴.md) (其底层范畴为 $\mathcal C_{\langle 1\rangle}$); 它也构成对称算畴.
 
+**例**. 对任意范畴 $\mathcal C$ 可构造对称算畴 $\mathcal C^{\sqcup}\to\Gamma$, 其 $\langle n \rangle$ 上的对象为 $\mathcal C$ 的对象列表 $(X_1,\cdots,X_n)$; 给定 $\Gamma$ 中的态射 $\alpha\colon \langle n \rangle \to \langle m \rangle$, 即对每个 $i\in\{1,\cdots,n\}$ 指定互不相交的子集 $S_i\subset\{1,\cdots,m\}$, 算畴 $\mathcal C^{\sqcup}\to\Gamma$ 在 $\alpha$ 上的态射 $(X_1,\cdots,X_n)\to (Y_1,\cdots,Y_m)$ 为对每个 $j\in S_i$ 指定 $X_i\to Y_j$.
+
+**注**. 此处 $\mathcal C^\sqcup$ 的记号确实和我的协变性约定产生了一丝不和谐. 按照 Lurie 等人的约定, $\mathcal C^{\sqcup}$ 中的活性态射 $(Y_1,\cdots,Y_m) \to X$ 相当于一族态射 $Y_i\to X$, 这符合了 $\sqcup$ 的含义. 但我们仍想象 $(X_1,\cdots,X_n)$ 是 $X_1,\cdots,X_n$ 的无交并, 只是这无交并不再表现出范畴论[和](和(范畴论).md)那样的行为...
+
+**例**. $1^\sqcup = \Gamma$.
+
 ## 弱 Segal 纤维化
 
 [代数模式](代数模式.md)之间的[弱 Segal 纤维化](弱Segal纤维化.md)是满足如下条件的态射 $p\colon \mathcal P \to \mathcal O$:
 
-- $\mathcal O$ 中的惰性映射存在水平提升 (换言之, 有函子 $\mathcal O_{\mathrm{int}}^{\mathrm{op}} \to \mathsf{Cat}$, $N\mapsto \mathcal P_N$);
+- $\mathcal O$ 中的惰性映射存在[拉回](推前.md)提升 (换言之, 有函子 $\mathcal O_{\mathrm{int}}^{\mathrm{op}} \to \mathsf{Cat}$, $N\mapsto \mathcal P_N$);
 - 对任意 $N\in\mathcal O$, 函子 $\mathcal P_N \to \operatorname{lim}_{E\rightarrowtail N}\mathcal P_{E}$ 为等价;
 - 给定 $X \in \mathcal P_N$, $Y\in\mathcal P_M$ 以及 $\mathcal O$ 中的态射 $f\colon N\to M$,
   $$

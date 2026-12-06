@@ -683,3 +683,7 @@ $$
 $$
 
 - $\mathbb D (K_0\otimes \mathbb D L_0) \geq w' - w$.
+
+## (2026-11-17)
+
+**定理**. $U_0\hookrightarrow X_0$ 光滑, $L_0$ 是 $U_0$ 上的纯权 $w$ lisse 层, 则 $\mathrm{IC}_{X_0} (L_0)$ 为纯权 $w + \operatorname{dim}U_0$ 层.

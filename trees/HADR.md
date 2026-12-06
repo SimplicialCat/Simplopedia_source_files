@@ -17,3 +17,4 @@ Higher Algebra Done Right 是[我](SimplicialCat.md)和一些朋友 2023 年建�
 [](HADR-3-assoc.md#:embed)
 
 [](HADR-4-fact.md#:embed)
+

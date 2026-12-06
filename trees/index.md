@@ -44,7 +44,11 @@ You may also want to visit [my personal main page](https://simplicialcat.github.
 
 (这一栏内容是我手动维护的, 而非由程序自动生成.)
 
-[](范畴谱.md)
+[](拟三角代数.md)
+
+[](形式群的模叠.md)
+
+[](范畴谱.md), [](∞-∞-范畴.md)
 
 [](notes-manifold-diagrams.md)
 

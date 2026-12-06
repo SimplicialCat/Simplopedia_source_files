@@ -28,3 +28,17 @@ $\mathbb E_n$-算畴的 $k$ 元运算的空间是 $\mathbb R^n$ 上 $k$ 个点�
 $$
 \mathbb E_n = \mathbb E_1^{\otimes n}.
 $$
+
+## 性质
+
+### 到 $\mathbb E_1$ 的遗忘
+
+算畴 $\mathbb E_n$ 中有 $S^{n-1}$ 个 $\mathbb E_1$. 具体地说, 有映射
+$$
+S^{n-1}\simeq \{\mathbb{R}\hookrightarrow\mathbb{R}^{n}\}\to\operatorname{Hom}_{\mathsf{Op}}(\mathbb E_1,\mathbb E_n),
+$$
+其中 $\{\mathbb{R}\hookrightarrow\mathbb{R}^{n}\}$ 表示 $\mathbb{R}$ 到 $\mathbb{R}^n$ 的线性嵌入的生象.
+这意味着对任意 $\mathbb E_n$-代数 $A$, 其有 $S^{n-1}$ 种方式遗忘为 $\mathbb E_1$-代数:
+$$
+S^{n-1} \times \mathsf{Alg}_{\mathbb E_n} (\mathcal C)\to \mathsf{Alg}_{\mathbb E_1}(\mathcal C).
+$$

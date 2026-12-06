@@ -13,3 +13,5 @@ author: [SimplicialCat](SimplicialCat.md)
 [](HADR-cart-patt.md#:embed)
 
 [](HADR-disint-assem.md#:embed)
+
+[](HADR-prod.md#:embed)

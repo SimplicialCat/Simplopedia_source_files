@@ -14,12 +14,13 @@ author: [SimplicialCat](SimplicialCat.md)
 
 [代数模式](代数模式.md)之间的**弱 Segal 纤维化**是满足如下条件的态射 $p\colon \mathcal P \to \mathcal O$:
 
-- $\mathcal O$ 中的惰性映射存在水平提升 (换言之, 有函子 $\mathcal O_{\mathrm{int}}^{\mathrm{op}} \to \mathsf{Cat}$, $N\mapsto \mathcal P_N$);
+- $\mathcal O$ 中的惰性映射存在[拉回](推前.md)提升 (换言之, 有函子 $\mathcal O_{\mathrm{int}}^{\mathrm{op}} \to \mathsf{Cat}$, $N\mapsto \mathcal P_N$);
 - 对任意 $N\in\mathcal O$, 函子 $\mathcal P_N \to \operatorname{lim}_{E\rightarrowtail N}\mathcal P_{E}$ 为等价;
 - 给定 $X \in \mathcal P_N$, $Y\in\mathcal P_M$ 以及 $\mathcal O$ 中的态射 $f\colon N\to M$,
   $$
      \operatorname{Hom}^f(X,Y) \simeq \operatorname{lim}_{g\colon E\rightarrowtail N}\operatorname{Hom}^{fg}(g^*X,Y).
   $$
+  这个条件又可表述为: $X$ 是其中所有基本对象 (即所有 $g\colon E \rightarrowtail N$ 给出的水平提升 $g^* X\rightarrowtail X$) 的 [$p$-余极限](相对极限.md).
 
 弱 Segal 纤维化之间的态射是保持惰性映射的水平提升的态射.
 

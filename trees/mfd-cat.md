@@ -23,6 +23,11 @@ author: [SimplicialCat](SimplicialCat.md)
   - [Ayala–Francis–Tanaka, Local structures on stratified spaces](AyalaFrancisTanaka.md)
   - [Ayala–Francis–Rozenblyum, A stratified homotopy hypothesis](AyalaFrancisRozenblyumStrat.md)
 
+### 分层空间的分解同调
+
+- 相关笔记: [分层空间的分解同调](strat-fact.md)
+- 参考文献: [Ayala–Francis–Tanaka, Factorization homology of stratified spaces](AyalaFrancisTanakaFact.md)
+
 ### $(\infty,n)$-范畴的分解同调
 
 - 相关笔记: [](notes-fact.md)
@@ -31,7 +36,13 @@ author: [SimplicialCat](SimplicialCat.md)
 ### 配边假设与缠结假设
 
 - 百科页面: [配边假设](配边假设.md), [缠结假设](缠结假设.md), [](cob-sing.md)
-- 参考文献: [Ayala–Francis, The cobordism hypothesis](AyalaFrancisCob.md)
+- 相关笔记:
+  - [](notes-AF-cob.md)
+  - [](notes-tang-1.md),
+  - (草稿) [](notes-tang-V.md)
+- 参考文献:
+  - [Ayala–Francis, The cobordism hypothesis](AyalaFrancisCob.md)
+  - [Ayala–Francis, The Tangle Hypothesis: Dimension 1](AyalaFrancisTangDim1.md)
 
 ## 线图与流形图
 
